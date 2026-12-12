@@ -473,4 +473,25 @@ COMMENT:Program:\nKl. 09.30 - mødetid i hallen\nKl. 09.45 - opvarmning\nK
  : Hallen
 SEQUENCE:1796920238
 END:VEVENT
+BEGIN:VEVENT
+DTEND;VALUE=DATE-TIME:20270418T110000Z
+DTSTART;VALUE=DATE-TIME:20270418T080000Z
+DTSTAMP;VALUE=DATE-TIME:20261212T035154Z
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T192015Z
+UID:activity57960668@holdsport
+DESCRIPTION:Program:\nKl. 08.40 ca. - afgang Djursland \nKl. 09.30 - møde
+ tid i Frederiksbjerg Idrætscenter - Hal 1\nKl. 09.45 - opvarmning\nKl. 1
+ 0.00 - kamp mod BMI\nKl. 11.00 - kamp mod Aabyhøj 3\nKl. 12.00 - kamp mo
+ d AGF\nKl. 13.00 - stævnet slutter og afgang mod Djursland. \n\nMødetid:
+  09:30\nMødested: Frederiksbjerg Idrætscenter - Hal 1
+URL:https://www.holdsport.dk/activities/57960668
+SUMMARY:U13🏀 GP stævne\, runde 6. 
+LOCATION:Frederiksbjerg Idrætscenter - Hal 1
+COMMENT:Program:\nKl. 08.40 ca. - afgang Djursland \nKl. 09.30 - mødetid 
+ i Frederiksbjerg Idrætscenter - Hal 1\nKl. 09.45 - opvarmning\nKl. 10.00
+  - kamp mod BMI\nKl. 11.00 - kamp mod Aabyhøj 3\nKl. 12.00 - kamp mod AG
+ F\nKl. 13.00 - stævnet slutter og afgang mod Djursland. \n\nMødetid: 09:
+ 30\nMødested: Frederiksbjerg Idrætscenter - Hal 1
+SEQUENCE:1797016815
+END:VEVENT
 END:VCALENDAR
